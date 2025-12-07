@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Innovation Academy</title>
+  <meta name="description" content="Innovation Academy - Learn, Create, Innovate" />
+  <style>
+    :root{--bg:#0f1724;--card:#0b1220;--accent:#06b6d4;--muted:#94a3b8}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;background:linear-gradient(180deg,#071024 0%, #051326 100%);color:#e6eef8;line-height:1.5}
+    .container{max-width:1000px;margin:32px auto;padding:0 16px}
+    header{display:flex;align-items:center;justify-content:space-between}
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo{width:56px;height:56px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#7c3aed);display:flex;align-items:center;justify-content:center;font-weight:700}
+    nav a{color:var(--muted);text-decoration:none;margin-left:18px;font-weight:600}
+    .hero{display:grid;grid-template-columns:1fr;gap:20px;align-items:center;margin:28px 0;padding:24px;border-radius:14px;background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent)}
+    .hero-left h1{font-size:28px;margin:0 0 8px}
+    .hero-left p{color:var(--muted);margin:0 0 16px}
+    .btn{display:inline-block;padding:10px 16px;border-radius:10px;background:var(--accent);color:#042029;font-weight:700;text-decoration:none}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:18px}
+    .card{background:rgba(255,255,255,0.03);padding:16px;border-radius:12px}
+    .card h3{margin:0 0 8px}
+    .card p{margin:0;color:var(--muted)}
+    section h2{margin-top:32px}
+    footer{margin:48px 0 20px;text-align:center;color:var(--muted)}
+    /* contact form */
+    form{display:grid;gap:10px}
+    input,textarea{padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit}
+    @media(min-width:800px){.hero{grid-template-columns:1fr 420px}.hero-left h1{font-size:36px}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">IA</div>
+        <div>
+          <div style="font-weight:800">Innovation Academy</div>
+          <div style="font-size:12px;color:var(--muted)">Learn • Create • Innovate</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#home">Home</a>
+        <a href="#courses">Courses</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="home" class="hero">
+        <div class="hero-left">
+          <h1>Innovation Academy में आपका स्वागत है</h1>
+          <p>हमारी ऑनलाइन कोर्स और प्रैक्टिकल प्रोजेक्ट्स से सीखें — कोडिंग, ऐप डेवलपमेंट, डिज़ाइन और प्रतियोगी परीक्षा तैयारी।</p>
+          <a class="btn" href="#courses">Courses देखें</a>
+          <div class="grid" style="margin-top:18px">
+            <div class="card"><h3>Live Classes</h3><p>साप्ताहिक लाइव सत्र और doubt clearing</p></div>
+            <div class="card"><h3>Projects</h3><p>हाथों-हाथ प्रोजेक्ट बनाएं और portfolio तैयार करें</p></div>
+            <div class="card"><h3>Notes</h3><p>Downloadable PDF और concise नोट्स</p></div>
+          </div>
+        </div>
+
+        <aside style="padding:18px;background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent);border-radius:12px">
+          <h3 style="margin-top:0">Join Now</h3>
+          <p style="color:var(--muted)">आज ही शुरू करें — Free trial उपलब्ध</p>
+          <a class="btn" href="#contact">रजिस्टर करें</a>
+          <div style="margin-top:12px;color:var(--muted);font-size:13px">WhatsApp: <a href="https://wa.me/919999999999" style="color:var(--accent);text-decoration:none">+91 99999 99999</a></div>
+        </aside>
+      </section>
+
+      <section id="courses">
+        <h2>हमारे Courses</h2>
+        <div class="grid">
+          <div class="card"><h3>Android Development (Kotlin)</h3><p>Beginner to Advanced — APK ready projects</p></div>
+          <div class="card"><h3>Web Development</h3><p>HTML, CSS, JavaScript, React — Deploy with GitHub Pages</p></div>
+          <div class="card"><h3>Data Science & Excel</h3><p>Excel, SQL, Power BI fundamentals</p></div>
+          <div class="card"><h3>Competitive Exam Notes</h3><p>SSC, Bank, Railway के लिए shortcut notes</p></div>
+        </div>
+      </section>
+
+      <section id="about">
+        <h2>About — Innovation Academy</h2>
+        <p style="color:var(--muted)">Innovation Academy का उद्देश्य practical और affordable शिक्षा देना है। हमारी टीम में अनुभवी instructors हैं जो छोटे-छोटे प्रोजेक्ट्स के माध्यम से सिखाते हैं।</p>
+      </section>
+
+      <section id="contact">
+        <h2>Contact</h2>
+        <p style="color:var(--muted)">कोई सवाल है? नीचे फॉर्म भरें या सीधे ईमेल/वाट्सऐप करें।</p>
+        <form action="mailto:youremail@example.com" method="post" enctype="text/plain">
+          <input type="text" name="name" placeholder="आपका नाम" required />
+          <input type="email" name="email" placeholder="आपका ईमेल" required />
+          <textarea name="message" rows="4" placeholder="संदेश" required></textarea>
+          <div style="display:flex;gap:8px">
+            <button type="submit" class="btn">Send Email</button>
+            <a class="btn" href="https://wa.me/919999999999" target="_blank">WhatsApp</a>
+          </div>
+        </form>
+      </section>
+
+    </main>
+
+    <footer>
+      © <span id="year"></span> Innovation Academy — Designed by Prasun
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('year').innerText = new Date().getFullYear();
+  </script>
+</body>
+</html>
